@@ -329,7 +329,7 @@ const ContactPage = () => {
                     <div>
                       <p className="text-xs text-slate-500">Location</p>
                       <p className="font-semibold text-slate-900">
-                        Gurgaon, India
+                        Gurgaon, Haryana, India
                       </p>
                     </div>
                   </li>
@@ -340,7 +340,7 @@ const ContactPage = () => {
                     <div>
                       <p className="text-xs text-slate-500">Email</p>
                       <p className="font-semibold text-slate-900">
-                        hello@zerovant.tech
+                        Zerovant.tech@gmail.com
                       </p>
                     </div>
                   </li>
@@ -351,7 +351,7 @@ const ContactPage = () => {
                     <div>
                       <p className="text-xs text-slate-500">WhatsApp / Phone</p>
                       <p className="font-semibold text-slate-900">
-                        +91 98XXX XXXXX
+                        +91 8581828136
                       </p>
                     </div>
                   </li>
